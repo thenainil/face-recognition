@@ -1,0 +1,43 @@
+:root {
+  --yellow: #FFD100;
+  --yellow-hover: #e6bc00;
+  --black: #111111;
+  --card: #1e1e1e;
+  --bg: #141414;
+  --text: #aaaaaa;
+  --text-light: #ffffff;
+  --border: #2a2a2a;
+  --shadow: 0 4px 20px rgba(0,0,0,0.4);
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  font-family: var(--sans);
+  font-size: 16px;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+}
+
+h1, h2, h3 {
+  color: var(--text-light);
+  font-weight: 700;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--sans);
+}
+
+a {
+  text-decoration: none;
+  color: var(--text);
+}
